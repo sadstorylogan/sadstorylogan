@@ -63,6 +63,6 @@ I'm a game developer in Istanbul. I write the code, make the art and sound, and 
 [Instagram](https://www.instagram.com/yonkoulogan/) ·
 [Email](mailto:iamlogandev@gmail.com)
 
-I write when something ships or breaks. Read it on [my site](https://imlogan.dev/writing) or follow the [RSS feed](https://imlogan.dev/feed.xml).
+I write when something ships or breaks. Read it on [my site](https://imlogan.dev/writing).
 
 <img src="https://streak-stats.demolab.com/?user=sadstorylogan&hide_border=true&disable_animations=true&border_radius=12&background=1A110B&stroke=4A3020&ring=D67430&fire=F0A765&currStreakNum=F7EDE2&currStreakLabel=F0A765&sideNums=F7EDE2&sideLabels=D9C3AE&dates=A89482" alt="GitHub contribution streak of sadstorylogan">
