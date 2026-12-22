@@ -24,7 +24,7 @@ I'm a game developer in Istanbul. I write the code, make the art and sound, and 
   </tr>
   <tr>
     <td width="42%">
-      <a href="https://imlogan.dev/pages/projects"><img src="assets/hitched.webp" width="100%" alt="Hitched! logo above a caravan of carts fighting goblins in a village-fair arena"></a>
+      <img src="assets/hitched.webp" width="100%" alt="Hitched! logo above a caravan of carts fighting goblins in a village-fair arena">
     </td>
     <td width="58%">
       <p><strong>Hitched!</strong><br><sub>Autobattler</sub></p>
