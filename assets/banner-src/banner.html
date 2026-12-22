@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  Source of assets/banner.webp (1280x460 at 2x, transparent rounded corners).
+
+  Add a game: put its 16:9 cover in assets/ and add one <img> line to .covers.
+  Three or four covers fit; the columns share the width equally.
+
+  Build (PowerShell, from the repo root; needs Edge and ffmpeg):
+
+    $png = "$env:TEMP\banner.png"
+    $src = "file:///" + (Resolve-Path assets/banner-src/banner.html).Path.Replace('\', '/').Replace(' ', '%20')
+    Start-Process -Wait "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" -ArgumentList "--headless", "--user-data-dir=`"$env:TEMP\banner-edge`"", "--hide-scrollbars", "--allow-file-access-from-files", "--default-background-color=00000000", "--force-device-scale-factor=2", "--window-size=1280,460", "--screenshot=`"$png`"", $src
+    ffmpeg -y -i $png -c:v libwebp -quality 88 -compression_level 6 assets/banner.webp
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Banner</title>
+<style>
+  @font-face { font-family: "Fraunces"; font-weight: 500; src: url("fonts/fraunces-v38-latin.woff2") format("woff2"); }
+  @font-face { font-family: "Geist"; font-weight: 400 600; src: url("fonts/geist-v5-latin.woff2") format("woff2"); }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: transparent; }
+
+  .banner {
+    width: 1280px;
+    height: 460px;
+    padding: 44px 48px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    border-radius: 24px;
+    color: #f7ede2;
+    background:
+      radial-gradient(ellipse 760px 420px at 88% -10%, rgb(214 116 48 / 0.38), transparent 70%),
+      radial-gradient(ellipse 900px 420px at 10% 115%, rgb(150 74 30 / 0.36), transparent 70%),
+      #1a110b;
+  }
+
+  .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .hey { font: 500 27px/1.2 "Geist", sans-serif; letter-spacing: -0.025em; color: #f0a765; }
+  h1 { margin-top: 10px; font: 500 65px/1.05 "Fraunces", Georgia, serif; letter-spacing: -0.025em; white-space: nowrap; }
+  .site { font: 500 23px/1.4 "Geist", sans-serif; letter-spacing: -0.02em; color: #d9c3ae; }
+
+  .covers { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 20px; }
+  .covers img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; box-shadow: 0 0 0 1px rgb(247 237 226 / 0.14), 0 14px 30px -10px rgb(0 0 0 / 0.7); }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="top">
+      <div>
+        <p class="hey">Hey, I’m Logan</p>
+        <h1>I build games and write about it</h1>
+      </div>
+      <p class="site">imlogan.dev</p>
+    </div>
+    <div class="covers">
+      <img src="../punching-my-sentence.webp" alt="">
+      <img src="../hitched.webp" alt="">
+      <img src="../long-rest.webp" alt="">
+    </div>
+  </div>
+</body>
+</html>
